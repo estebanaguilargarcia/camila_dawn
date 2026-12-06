@@ -2,27 +2,27 @@ let intentos = 0;
 
 const preguntas = [
 
-    "¿Segura, amor? 🥺",
+    "¿Segura, amor? ",
 
-    "¿Lo pensaste bien? 👀",
+    "¿Lo pensaste bien? ",
 
-    "¡Pero si hasta hice una página para ti! 😂",
+    "¡Pero si hasta hice una página para ti! ",
 
-    "¿Y si te invito a comer? 🍕",
+    "¿Y si te invito a comer? ",
 
-    "¿Ni con un pollito a la brasa? 😭",
+    "¿Ni con un pollito a la brasa? ",
 
-    "¿Y si prometo darte muchos besitos? 😘",
+    "¿Y si prometo darte muchos besitos? ",
 
-    "¡Mi corazón está sufriendo! 💔",
+    "¡Mi corazón está sufriendo! ",
 
     "¿Y si te regalo flores? 🌹",
 
     "¿Ni porque soy tu programador favorito? 💻",
 
-    "Amor, piénsalo otra vez 🥹",
+    "Amor, piénsalo otra vez ",
 
-    "¿Y si te doy mi comida también? 😂",
+    "¿Y si te doy mi comida también? ",
 
     "¡Ya no sé cómo convencerte! 😭",
 
@@ -62,8 +62,8 @@ function aceptar() {
     const mensaje = document.getElementById("mensaje");
 
     mensaje.textContent =
-        "Te elegiría hoy, mañana y todos los días de mi vida. " +
-        "Gracias por ser parte de mi felicidad. " +
+        "Prometo hacerte feliz . " +
+        "En cualquier momento, sea bueno o malo, " +
         "¡Te amo muchísimo, Camila! ❤️";
 
     mensaje.classList.add("celebracion");
