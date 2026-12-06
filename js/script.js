@@ -16,17 +16,17 @@ const preguntas = [
 
     "¡Mi corazón está sufriendo! ",
 
-    "¿Y si te regalo flores? 🌹",
+    "¿Y si te regalo flores? ",
 
-    "¿Ni porque soy tu programador favorito? 💻",
+    "¿Ni porque soy tu programador favorito? ",
 
     "Amor, piénsalo otra vez ",
 
     "¿Y si te doy mi comida también? ",
 
-    "¡Ya no sé cómo convencerte! 😭",
+    "¡Ya no sé cómo convencerte! ",
 
-    "¿Me das otra oportunidad? ❤️"
+    "¿Me das otra oportunidad? "
 
 ];
 
