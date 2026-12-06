@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -93,15 +93,25 @@
 
             <div class="pregunta">
 
-                <h3>¿Te quieres casar conmigo?</h3>
+    <h3 id="pregunta">
+        ¿Te quieres casar conmigo?
+    </h3>
 
-                <button onclick="mostrarMensaje()">
-                    Abre mi corazón ♡
-                </button>
+        <div class="botones" id="botones">
 
-                <p id="mensaje"></p>
+            <button id="btnSi" onclick="aceptar()">
+            Sí, acepto ❤️
+        </button>
 
-            </div>
+            <button id="btnNo" onclick="rechazar()">
+            No 🥺
+            </button>
+
+     </div>
+
+        <p id="mensaje"></p>
+
+    </div>
 
         </section>
 

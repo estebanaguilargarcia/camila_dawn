@@ -286,3 +286,66 @@ footer {
         transition: none;
     }
 }
+
+/* Botones de la propuesta */
+
+.botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+#btnSi {
+    background: linear-gradient(
+        135deg,
+        #ff7096,
+        #b83260
+    );
+    color: white;
+    font-size: 18px;
+    padding: 15px 30px;
+    transition: all 0.4s ease;
+}
+
+#btnNo {
+    background: #f5dce5;
+    color: #963657;
+    border: 1px solid #dca4b8;
+    font-size: 16px;
+    padding: 15px 25px;
+    box-shadow: none;
+}
+
+#btnNo:hover {
+    background: #edc5d4;
+}
+
+#pregunta {
+    transition: all 0.3s ease;
+}
+
+#mensaje {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #c43d70;
+    line-height: 1.5;
+}
+
+.celebracion {
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
