@@ -1,4 +1,4 @@
 function mostrarMensaje() {
     document.getElementById("mensaje").textContent =
-        "¡Gracias por visitar mi página web!";
+        "¡no se tu respuesta, pero te amo!";
 }
