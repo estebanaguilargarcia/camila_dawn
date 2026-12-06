@@ -44,8 +44,8 @@ main {
 
 .tarjeta img {
     width: 100%;
-    max-height: 300px;
-    object-fit: cover;
+    height: 350px;
+    object-fit: contain;
     border-radius: 15px;
     margin-bottom: 20px;
 }
